@@ -1,10 +1,11 @@
-# Reelwright
+# Reelwright → SpectraCut
 
-**An AI-run creator studio.** You record; Reelwright does the rest — research, script, a voice-following teleprompter, best-take rough cuts, motion graphics in your own house style, music, captions, Shorts, multi-platform publishing (always behind your approval), and a retention-to-script learning loop that makes each video better than the last.
+**Reelwright has merged into [SpectraCut](https://github.com/RapierCraftStudios/spectracut).** This repository is archived and read-only.
 
-Built first for [@itsMrDubey](https://youtube.com/@itsMrDubey) — every video on the channel is made with it. Public so other creators can self-host it too.
+SpectraCut is now one agent-native studio: it makes content (CGI, live-UI capture, creator footage, gameplay), edits and finishes it, posts it everywhere behind approval, engages the community and learns from the results.
 
-> Status: bootstrapping. Design: [`docs/engineering/technical-spike.md`](docs/engineering/technical-spike.md). Build plan: milestones and issues.
+- **Code**: imported with full history in [spectracut#374](https://github.com/RapierCraftStudios/spectracut/pull/374), then folded into SpectraCut's own packages ([#420](https://github.com/RapierCraftStudios/spectracut/issues/420)).
+- **Issues and milestones**: all open issues moved to SpectraCut (Content M1–M4 and the ISD gameplay test bed milestones). Links to old issues redirect.
+- **Design**: the merged design is [spectracut#419](https://github.com/RapierCraftStudios/spectracut/issues/419).
 
-## License
 AGPL-3.0-or-later. A [RapierCraft Studios](https://github.com/RapierCraftStudios) project.
