@@ -1,6 +1,8 @@
-# Reelwright → SpectraCut
+# Archived: moved to SpectraCut
 
-**Reelwright has merged into [SpectraCut](https://github.com/RapierCraftStudios/spectracut).** This repository is archived and read-only.
+> **Notice:** this RapierCraft project has moved to [SpectraCut](https://github.com/RapierCraftStudios/spectracut) and no longer uses the old name. It is **not affiliated with ReelWright** (https://reelwright.ai), an unrelated video production service.
+
+**This project has merged into [SpectraCut](https://github.com/RapierCraftStudios/spectracut).** This repository is archived and read-only.
 
 SpectraCut is now one agent-native studio: it makes content (CGI, live-UI capture, creator footage, gameplay), edits and finishes it, posts it everywhere behind approval, engages the community and learns from the results.
 
